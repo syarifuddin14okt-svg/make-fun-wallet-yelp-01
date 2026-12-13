@@ -2,11 +2,11 @@
 
 # Your Wallet's One-Line Yelp Review of Your Spending
 
-> ★☆☆☆☆ Owner drains me at 2am on impulse buys, funds apps unopened since spring, and volunteered me for round-up savings I never agreed to. Would not be carried again.
+> ★☆☆☆☆ Came for responsible budgeting, got 2am impulse buys, a gym app unopened since March, and round-ups skimming my change like a tip I never approved. Zero stars if Yelp allowed it.
 
 ## Why it works
 
-The one-star rating lands instantly, then three wallet-only specifics stack up — the 2am impulse buy, the forgotten subscription, and round-up savings imposed without consent — before the final line turns the review into a refusal to be carried again.
+The one-star rating lands instantly, then three wallet-only specifics stack up — the 2am impulse buy, the gym app unopened since March, and round-ups skimming change like an unapproved tip — before the closing twist asks for zero stars.
 
 ## Run
 
