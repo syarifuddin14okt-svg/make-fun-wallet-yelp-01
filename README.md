@@ -2,11 +2,11 @@
 
 # Your Wallet's One-Line Yelp Review of Your Spending
 
-> ★☆☆☆☆ Came for responsible budgeting, got 2am impulse buys, a gym app unopened since March, and round-ups skimming my change like a tip I never approved. Zero stars if Yelp allowed it.
+> ★☆☆☆☆ Ambiance: back pocket, sat on all day. Menu: receipts, expired coupons, an "emergency" $20 spent every Friday — then he shakes me at checkout like I hid it. Would not return; I can't leave.
 
 ## Why it works
 
-The one-star rating lands instantly, then three wallet-only specifics stack up — the 2am impulse buy, the gym app unopened since March, and round-ups skimming change like an unapproved tip — before the closing twist asks for zero stars.
+It borrows Yelp's own vocabulary — one star, "Ambiance," "Menu," "Would not return" — but every detail is wallet-only: sat on in a back pocket, stuffed with receipts and expired coupons, holding an "emergency" $20 that gets spent every Friday, then shaken at checkout as if it hid the money. The closing twist is that this reviewer, unlike any other, physically can't leave.
 
 ## Run
 
